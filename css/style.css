@@ -1,14 +1,14 @@
 /* Custom CSS untuk tampilan yang lebih rapi */
 body {
-    background-color: #9cbeaf; /* Warna latar belakang */
+    background-color: #7da594; /* Warna latar belakang */
 }
 
 /* Modifikasi pada Navbar */
 .navbar {
     /* MENGUBAH BACKGROUND HEADER MENJADI WARNA CREAM */
     background-color: #F5F5DC !important; 
-    border-bottom: 2px solid #040c14; /* Ditebalkan sedikit */
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Menambahkan bayangan lembut */
+    border-bottom: 2px solid #edf0f3; /* Ditebalkan sedikit */
+    box-shadow: 0 2px 4px rgba(240, 238, 238, 0.1); /* Menambahkan bayangan lembut */
 }
 
 .card {
@@ -17,5 +17,5 @@ body {
 }
 
 h2 {
-    color: #86a0c6; /* Warna biru Bootstrap primary */
+    color: #0a0a0b; /* Warna biru Bootstrap primary */
 }

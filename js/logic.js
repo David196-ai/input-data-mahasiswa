@@ -48,7 +48,7 @@ const simpanData = async (data) => {
     const nilaiData = {
         // id_nilai akan otomatis dibuat oleh Firestore
         nim: data.nim,
-        kode_mk: kode_mk.trim(),
+        matkul: data.mataKuliah.trim(),
         nilai: parseFloat(data.nilai),
         tanggal_input: firebase.firestore.FieldValue.serverTimestamp() // Timestamp
     };
@@ -117,7 +117,7 @@ const loadData = async () => {
              row.insertCell(0).textContent = no++;
              row.insertCell(1).textContent = mhsNama;
              row.insertCell(2).textContent = item.nim;
-             row.insertCell(3).textContent = item.kode_mk || 'MK Unknown';
+             row.insertCell(3).textContent = item.matkul;
              row.insertCell(4).textContent = item.nilai.toFixed(2);
         }
 
